@@ -1,0 +1,24 @@
+# Virtual Environment
+zomato_env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Streamlit Cache
+.streamlit/
+
+# Environment Variables
+.env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Mac System Files
+.DS_Store
+
+# Logs
+*.log
